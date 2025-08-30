@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Auto Bing Reward</title>
+  <style>
+    body { font-family: "Segoe UI", system-ui, sans-serif; width: 280px; padding: 16px; background-color: #f3f3f3; color: #333; }
+    .header { display: flex; align-items: center; margin-bottom: 16px; }
+    .header img { width: 24px; height: 24px; margin-right: 8px; }
+    .header h3 { margin: 0; font-size: 16px; font-weight: 600; }
+    button { width: 100%; padding: 10px; font-size: 14px; font-weight: 600; cursor: pointer; border-radius: 4px; border: 1px solid transparent; margin-bottom: 8px; }
+    #runBtn { background-color: #0078d4; color: white; }
+    #runBtn:hover { background-color: #005a9e; }
+    .secondary-btn { background-color: #fff; color: #333; border-color: #ccc; }
+    .secondary-btn:hover { background-color: #e6e6e6; }
+    #status-container { background-color: #fff; border: 1px solid #e1e1e1; border-radius: 4px; padding: 12px; font-size: 13px; text-align: center; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="assets/48.png" alt="logo">
+    <h3>Auto Bing Reward</h3>
+  </div>
+  <button id="runBtn">Run Tasks Manually</button>
+  <button id="downloadBtn" class="secondary-btn" style="display: none;">Download Run Logs</button>
+  <button id="clearBtn" class="secondary-btn" style="display: none;">Clear Logs</button>
+  <div id="status-container">
+    <div id="status">Ready to run.</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

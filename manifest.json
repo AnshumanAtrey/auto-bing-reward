@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Bing Reward",
+  "version": "3.0",
+  "description": "Automatically completes daily tasks on the Microsoft Rewards page.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "scripting",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://rewards.bing.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "assets/16.png",
+      "48": "assets/48.png",
+      "128": "assets/128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/16.png",
+    "48": "assets/48.png",
+    "128": "assets/128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["content.js"],
+      "matches": ["https://rewards.bing.com/*"]
+    }
+  ]
+}
